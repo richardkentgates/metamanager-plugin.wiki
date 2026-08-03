@@ -13,6 +13,7 @@
 - [[RSS Feed]]
 - [[WP-CLI]]
 - [[REST API]]
+- [[Software-Compatibility]]
 
 **Operations**
 - [[Uninstall]]
